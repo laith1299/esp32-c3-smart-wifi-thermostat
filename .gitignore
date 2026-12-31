@@ -1,0 +1,18 @@
+# Exclude private Wi-Fi and Blynk IoT credentials from version control
+secrets.h
+Blynk.txt
+
+# Arduino & PlatformIO build artifacts
+build/
+.pio/
+*.bin
+*.elf
+*.map
+*.hex
+*.eep
+
+# IDE and OS files
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
